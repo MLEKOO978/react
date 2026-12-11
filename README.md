@@ -26,9 +26,8 @@ Do uruchomienia projektu potrzebne są:
 Instalacja i uruchomienie
 
 1. Pobierz projekt lub sklonuj repozytorium na komputer
-2. wypakuj plik zip
-3. Otwórz terminal w głównym folderze projektu
-4. Zainstaluj zależności:
+2. Otwórz terminal w głównym folderze projektu
+3. Zainstaluj zależności:
 
    npm install
  
